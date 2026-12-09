@@ -2,7 +2,7 @@
 
 Writes one git commit subject line for a Friday 5 PM production
 hotfix to /output/entry.txt, as required by the make.fun bounty.
-The output is fixed and deterministic.
+The output is fixed, deterministic, and one line long.
 """
 
 from pathlib import Path
